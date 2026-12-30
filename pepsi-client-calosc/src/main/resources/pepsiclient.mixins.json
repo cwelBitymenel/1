@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.pepsi.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftClientMixin", "SplashOverlayMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
